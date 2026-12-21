@@ -1,0 +1,1817 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.08,
+    "text": " If you assign one JIRA ticket inside your Texas office",
+    "words": [
+      {
+        "start": 0.0,
+        "end": 0.14,
+        "word": " If"
+      },
+      {
+        "start": 0.14,
+        "end": 0.26,
+        "word": " you"
+      },
+      {
+        "start": 0.26,
+        "end": 0.54,
+        "word": " assign"
+      },
+      {
+        "start": 0.54,
+        "end": 0.98,
+        "word": " one"
+      },
+      {
+        "start": 0.98,
+        "end": 1.38,
+        "word": " JIRA"
+      },
+      {
+        "start": 1.38,
+        "end": 1.62,
+        "word": " ticket"
+      },
+      {
+        "start": 1.62,
+        "end": 2.04,
+        "word": " inside"
+      },
+      {
+        "start": 2.04,
+        "end": 2.36,
+        "word": " your"
+      },
+      {
+        "start": 2.36,
+        "end": 2.66,
+        "word": " Texas"
+      },
+      {
+        "start": 2.66,
+        "end": 3.08,
+        "word": " office"
+      }
+    ]
+  },
+  {
+    "start": 3.08,
+    "end": 5.38,
+    "text": " to the wrong dual national engineer,",
+    "words": [
+      {
+        "start": 3.08,
+        "end": 3.42,
+        "word": " to"
+      },
+      {
+        "start": 3.42,
+        "end": 3.52,
+        "word": " the"
+      },
+      {
+        "start": 3.52,
+        "end": 3.86,
+        "word": " wrong"
+      },
+      {
+        "start": 3.86,
+        "end": 4.2,
+        "word": " dual"
+      },
+      {
+        "start": 4.2,
+        "end": 4.64,
+        "word": " national"
+      },
+      {
+        "start": 4.64,
+        "end": 5.38,
+        "word": " engineer,"
+      }
+    ]
+  },
+  {
+    "start": 5.82,
+    "end": 8.24,
+    "text": " US law calls that an illegal export.",
+    "words": [
+      {
+        "start": 5.82,
+        "end": 6.08,
+        "word": " US"
+      },
+      {
+        "start": 6.08,
+        "end": 6.44,
+        "word": " law"
+      },
+      {
+        "start": 6.44,
+        "end": 6.86,
+        "word": " calls"
+      },
+      {
+        "start": 6.86,
+        "end": 7.1,
+        "word": " that"
+      },
+      {
+        "start": 7.1,
+        "end": 7.3,
+        "word": " an"
+      },
+      {
+        "start": 7.3,
+        "end": 7.58,
+        "word": " illegal"
+      },
+      {
+        "start": 7.58,
+        "end": 8.24,
+        "word": " export."
+      }
+    ]
+  },
+  {
+    "start": 8.98,
+    "end": 13.3,
+    "text": " Civil penalties reach $1.27 million per ITAR violation.",
+    "words": [
+      {
+        "start": 8.98,
+        "end": 9.16,
+        "word": " Civil"
+      },
+      {
+        "start": 9.16,
+        "end": 9.5,
+        "word": " penalties"
+      },
+      {
+        "start": 9.5,
+        "end": 9.98,
+        "word": " reach"
+      },
+      {
+        "start": 9.98,
+        "end": 10.36,
+        "word": " $1"
+      },
+      {
+        "start": 10.36,
+        "end": 11.02,
+        "word": ".27"
+      },
+      {
+        "start": 11.02,
+        "end": 11.74,
+        "word": " million"
+      },
+      {
+        "start": 11.74,
+        "end": 12.6,
+        "word": " per"
+      },
+      {
+        "start": 12.6,
+        "end": 13.02,
+        "word": " ITAR"
+      },
+      {
+        "start": 13.02,
+        "end": 13.3,
+        "word": " violation."
+      }
+    ]
+  },
+  {
+    "start": 14.22,
+    "end": 16.66,
+    "text": " Deemed gate is a deterministic EAR",
+    "words": [
+      {
+        "start": 14.22,
+        "end": 14.58,
+        "word": " Deemed"
+      },
+      {
+        "start": 14.58,
+        "end": 14.76,
+        "word": " gate"
+      },
+      {
+        "start": 14.76,
+        "end": 15.08,
+        "word": " is"
+      },
+      {
+        "start": 15.08,
+        "end": 15.18,
+        "word": " a"
+      },
+      {
+        "start": 15.18,
+        "end": 15.76,
+        "word": " deterministic"
+      },
+      {
+        "start": 15.76,
+        "end": 16.66,
+        "word": " EAR"
+      }
+    ]
+  },
+  {
+    "start": 16.66,
+    "end": 18.68,
+    "text": " and ITAR deemed export gate",
+    "words": [
+      {
+        "start": 16.66,
+        "end": 16.94,
+        "word": " and"
+      },
+      {
+        "start": 16.94,
+        "end": 17.46,
+        "word": " ITAR"
+      },
+      {
+        "start": 17.46,
+        "end": 17.74,
+        "word": " deemed"
+      },
+      {
+        "start": 17.74,
+        "end": 18.28,
+        "word": " export"
+      },
+      {
+        "start": 18.28,
+        "end": 18.68,
+        "word": " gate"
+      }
+    ]
+  },
+  {
+    "start": 18.68,
+    "end": 20.74,
+    "text": " that runs entirely on Atlassian.",
+    "words": [
+      {
+        "start": 18.68,
+        "end": 18.98,
+        "word": " that"
+      },
+      {
+        "start": 18.98,
+        "end": 19.2,
+        "word": " runs"
+      },
+      {
+        "start": 19.2,
+        "end": 19.78,
+        "word": " entirely"
+      },
+      {
+        "start": 19.78,
+        "end": 20.22,
+        "word": " on"
+      },
+      {
+        "start": 20.22,
+        "end": 20.74,
+        "word": " Atlassian."
+      }
+    ]
+  },
+  {
+    "start": 21.42,
+    "end": 24.18,
+    "text": " No external APIs, no LLM math.",
+    "words": [
+      {
+        "start": 21.42,
+        "end": 21.48,
+        "word": " No"
+      },
+      {
+        "start": 21.48,
+        "end": 21.8,
+        "word": " external"
+      },
+      {
+        "start": 21.8,
+        "end": 22.2,
+        "word": " APIs,"
+      },
+      {
+        "start": 23.04,
+        "end": 23.28,
+        "word": " no"
+      },
+      {
+        "start": 23.28,
+        "end": 23.88,
+        "word": " LLM"
+      },
+      {
+        "start": 23.88,
+        "end": 24.18,
+        "word": " math."
+      }
+    ]
+  },
+  {
+    "start": 24.72,
+    "end": 28.08,
+    "text": " This is the export control tower on a clean judge project.",
+    "words": [
+      {
+        "start": 24.72,
+        "end": 24.94,
+        "word": " This"
+      },
+      {
+        "start": 24.94,
+        "end": 25.18,
+        "word": " is"
+      },
+      {
+        "start": 25.18,
+        "end": 25.34,
+        "word": " the"
+      },
+      {
+        "start": 25.34,
+        "end": 25.6,
+        "word": " export"
+      },
+      {
+        "start": 25.6,
+        "end": 26.04,
+        "word": " control"
+      },
+      {
+        "start": 26.04,
+        "end": 26.6,
+        "word": " tower"
+      },
+      {
+        "start": 26.6,
+        "end": 26.86,
+        "word": " on"
+      },
+      {
+        "start": 26.86,
+        "end": 26.96,
+        "word": " a"
+      },
+      {
+        "start": 26.96,
+        "end": 27.2,
+        "word": " clean"
+      },
+      {
+        "start": 27.2,
+        "end": 27.48,
+        "word": " judge"
+      },
+      {
+        "start": 27.48,
+        "end": 28.08,
+        "word": " project."
+      }
+    ]
+  },
+  {
+    "start": 28.720000000000002,
+    "end": 30.44,
+    "text": " One click loads the demo program.",
+    "words": [
+      {
+        "start": 28.32,
+        "end": 28.8,
+        "word": " One"
+      },
+      {
+        "start": 28.8,
+        "end": 29.14,
+        "word": " click"
+      },
+      {
+        "start": 29.14,
+        "end": 29.42,
+        "word": " loads"
+      },
+      {
+        "start": 29.42,
+        "end": 29.74,
+        "word": " the"
+      },
+      {
+        "start": 29.74,
+        "end": 29.92,
+        "word": " demo"
+      },
+      {
+        "start": 29.92,
+        "end": 30.44,
+        "word": " program."
+      }
+    ]
+  },
+  {
+    "start": 31.0,
+    "end": 36.120000000000005,
+    "text": " Statutory exposure prevented $1,645,552.",
+    "words": [
+      {
+        "start": 31.0,
+        "end": 31.48,
+        "word": " Statutory"
+      },
+      {
+        "start": 31.48,
+        "end": 32.02,
+        "word": " exposure"
+      },
+      {
+        "start": 32.02,
+        "end": 32.68,
+        "word": " prevented"
+      },
+      {
+        "start": 32.68,
+        "end": 33.48,
+        "word": " $1"
+      },
+      {
+        "start": 33.48,
+        "end": 34.26,
+        "word": ",645"
+      },
+      {
+        "start": 34.26,
+        "end": 36.120000000000005,
+        "word": ",552."
+      }
+    ]
+  },
+  {
+    "start": 37.56,
+    "end": 42.56,
+    "text": " Ticket Judge-6 is EAR ECCN 3001,",
+    "words": [
+      {
+        "start": 37.56,
+        "end": 38.06,
+        "word": " Ticket"
+      },
+      {
+        "start": 38.06,
+        "end": 38.36,
+        "word": " Judge"
+      },
+      {
+        "start": 38.36,
+        "end": 39.2,
+        "word": "-6"
+      },
+      {
+        "start": 39.2,
+        "end": 39.56,
+        "word": " is"
+      },
+      {
+        "start": 39.56,
+        "end": 40.22,
+        "word": " EAR"
+      },
+      {
+        "start": 40.22,
+        "end": 41.22,
+        "word": " ECCN"
+      },
+      {
+        "start": 41.22,
+        "end": 42.56,
+        "word": " 3001,"
+      }
+    ]
+  },
+  {
+    "start": 42.82,
+    "end": 45.52,
+    "text": " assigned to Dr. Wei Chen, born in China,",
+    "words": [
+      {
+        "start": 42.82,
+        "end": 43.22,
+        "word": " assigned"
+      },
+      {
+        "start": 43.22,
+        "end": 43.52,
+        "word": " to"
+      },
+      {
+        "start": 43.52,
+        "end": 43.88,
+        "word": " Dr."
+      },
+      {
+        "start": 44.08,
+        "end": 44.14,
+        "word": " Wei"
+      },
+      {
+        "start": 44.14,
+        "end": 44.5,
+        "word": " Chen,"
+      },
+      {
+        "start": 44.86,
+        "end": 45.08,
+        "word": " born"
+      },
+      {
+        "start": 45.08,
+        "end": 45.26,
+        "word": " in"
+      },
+      {
+        "start": 45.26,
+        "end": 45.52,
+        "word": " China,"
+      }
+    ]
+  },
+  {
+    "start": 46.02,
+    "end": 47.02,
+    "text": " now a Canadian citizen.",
+    "words": [
+      {
+        "start": 46.02,
+        "end": 46.16,
+        "word": " now"
+      },
+      {
+        "start": 46.16,
+        "end": 46.3,
+        "word": " a"
+      },
+      {
+        "start": 46.3,
+        "end": 46.5,
+        "word": " Canadian"
+      },
+      {
+        "start": 46.5,
+        "end": 47.02,
+        "word": " citizen."
+      }
+    ]
+  },
+  {
+    "start": 47.7,
+    "end": 52.12,
+    "text": " Under EAR 15 CFR 734.13B,",
+    "words": [
+      {
+        "start": 47.7,
+        "end": 47.88,
+        "word": " Under"
+      },
+      {
+        "start": 47.88,
+        "end": 48.4,
+        "word": " EAR"
+      },
+      {
+        "start": 48.4,
+        "end": 48.88,
+        "word": " 15"
+      },
+      {
+        "start": 48.88,
+        "end": 49.46,
+        "word": " CFR"
+      },
+      {
+        "start": 49.46,
+        "end": 50.7,
+        "word": " 734"
+      },
+      {
+        "start": 50.7,
+        "end": 52.12,
+        "word": ".13B,"
+      }
+    ]
+  },
+  {
+    "start": 52.5,
+    "end": 54.82,
+    "text": " only the most recent nationality counts.",
+    "words": [
+      {
+        "start": 52.5,
+        "end": 52.86,
+        "word": " only"
+      },
+      {
+        "start": 52.86,
+        "end": 53.02,
+        "word": " the"
+      },
+      {
+        "start": 53.02,
+        "end": 53.28,
+        "word": " most"
+      },
+      {
+        "start": 53.28,
+        "end": 53.78,
+        "word": " recent"
+      },
+      {
+        "start": 53.78,
+        "end": 54.2,
+        "word": " nationality"
+      },
+      {
+        "start": 54.2,
+        "end": 54.82,
+        "word": " counts."
+      }
+    ]
+  },
+  {
+    "start": 55.76,
+    "end": 56.8,
+    "text": " Canada is NLR.",
+    "words": [
+      {
+        "start": 55.76,
+        "end": 55.76,
+        "word": " Canada"
+      },
+      {
+        "start": 55.76,
+        "end": 56.16,
+        "word": " is"
+      },
+      {
+        "start": 56.16,
+        "end": 56.8,
+        "word": " NLR."
+      }
+    ]
+  },
+  {
+    "start": 57.36000000000001,
+    "end": 58.44,
+    "text": " Verdict, clear.",
+    "words": [
+      {
+        "start": 57.23,
+        "end": 57.66,
+        "word": " Verdict,"
+      },
+      {
+        "start": 58.12,
+        "end": 58.44,
+        "word": " clear."
+      }
+    ]
+  },
+  {
+    "start": 59.2,
+    "end": 60.9,
+    "text": " The same engineer on Judge 7,",
+    "words": [
+      {
+        "start": 59.2,
+        "end": 59.26,
+        "word": " The"
+      },
+      {
+        "start": 59.26,
+        "end": 59.46,
+        "word": " same"
+      },
+      {
+        "start": 59.46,
+        "end": 59.88,
+        "word": " engineer"
+      },
+      {
+        "start": 59.88,
+        "end": 60.2,
+        "word": " on"
+      },
+      {
+        "start": 60.2,
+        "end": 60.38,
+        "word": " Judge"
+      },
+      {
+        "start": 60.38,
+        "end": 60.9,
+        "word": " 7,"
+      }
+    ]
+  },
+  {
+    "start": 61.32,
+    "end": 63.42,
+    "text": " ITAR USML Category 4.",
+    "words": [
+      {
+        "start": 61.32,
+        "end": 61.7,
+        "word": " ITAR"
+      },
+      {
+        "start": 61.7,
+        "end": 62.38,
+        "word": " USML"
+      },
+      {
+        "start": 62.38,
+        "end": 62.8,
+        "word": " Category"
+      },
+      {
+        "start": 62.8,
+        "end": 63.42,
+        "word": " 4."
+      }
+    ]
+  },
+  {
+    "start": 63.94,
+    "end": 68.34,
+    "text": " ITAR 22 CFR 120.50B evaluates",
+    "words": [
+      {
+        "start": 63.94,
+        "end": 64.36,
+        "word": " ITAR"
+      },
+      {
+        "start": 64.36,
+        "end": 64.76,
+        "word": " 22"
+      },
+      {
+        "start": 64.76,
+        "end": 65.38,
+        "word": " CFR"
+      },
+      {
+        "start": 65.38,
+        "end": 65.96,
+        "word": " 120"
+      },
+      {
+        "start": 65.96,
+        "end": 67.88,
+        "word": ".50B"
+      },
+      {
+        "start": 67.88,
+        "end": 68.34,
+        "word": " evaluates"
+      }
+    ]
+  },
+  {
+    "start": 68.88000000000001,
+    "end": 70.62,
+    "text": " every current and prior nationality.",
+    "words": [
+      {
+        "start": 68.65,
+        "end": 69.08,
+        "word": " every"
+      },
+      {
+        "start": 69.08,
+        "end": 69.54,
+        "word": " current"
+      },
+      {
+        "start": 69.54,
+        "end": 69.78,
+        "word": " and"
+      },
+      {
+        "start": 69.78,
+        "end": 70.04,
+        "word": " prior"
+      },
+      {
+        "start": 70.04,
+        "end": 70.62,
+        "word": " nationality."
+      }
+    ]
+  },
+  {
+    "start": 71.46,
+    "end": 74.94,
+    "text": " China is a 126.1 proscribed country.",
+    "words": [
+      {
+        "start": 71.46,
+        "end": 71.62,
+        "word": " China"
+      },
+      {
+        "start": 71.62,
+        "end": 72.06,
+        "word": " is"
+      },
+      {
+        "start": 72.06,
+        "end": 72.14,
+        "word": " a"
+      },
+      {
+        "start": 72.14,
+        "end": 72.74,
+        "word": " 126"
+      },
+      {
+        "start": 72.74,
+        "end": 73.84,
+        "word": ".1"
+      },
+      {
+        "start": 73.84,
+        "end": 74.36,
+        "word": " proscribed"
+      },
+      {
+        "start": 74.36,
+        "end": 74.94,
+        "word": " country."
+      }
+    ]
+  },
+  {
+    "start": 75.5,
+    "end": 78.28,
+    "text": " Verdict, prohibited, hard block armed.",
+    "words": [
+      {
+        "start": 75.5,
+        "end": 75.8,
+        "word": " Verdict,"
+      },
+      {
+        "start": 76.2,
+        "end": 76.7,
+        "word": " prohibited,"
+      },
+      {
+        "start": 77.46,
+        "end": 77.52,
+        "word": " hard"
+      },
+      {
+        "start": 77.52,
+        "end": 77.78,
+        "word": " block"
+      },
+      {
+        "start": 77.78,
+        "end": 78.28,
+        "word": " armed."
+      }
+    ]
+  },
+  {
+    "start": 79.12,
+    "end": 79.56,
+    "text": " Watch the workflow.",
+    "words": [
+      {
+        "start": 79.12,
+        "end": 79.14,
+        "word": " Watch"
+      },
+      {
+        "start": 79.14,
+        "end": 79.38,
+        "word": " the"
+      },
+      {
+        "start": 79.38,
+        "end": 79.56,
+        "word": " workflow."
+      }
+    ]
+  },
+  {
+    "start": 80.52,
+    "end": 83.62,
+    "text": " Moving Judge 7 from backlog to in progress fails.",
+    "words": [
+      {
+        "start": 80.52,
+        "end": 80.62,
+        "word": " Moving"
+      },
+      {
+        "start": 80.62,
+        "end": 80.86,
+        "word": " Judge"
+      },
+      {
+        "start": 80.86,
+        "end": 81.34,
+        "word": " 7"
+      },
+      {
+        "start": 81.34,
+        "end": 81.64,
+        "word": " from"
+      },
+      {
+        "start": 81.64,
+        "end": 81.94,
+        "word": " backlog"
+      },
+      {
+        "start": 81.94,
+        "end": 82.42,
+        "word": " to"
+      },
+      {
+        "start": 82.42,
+        "end": 82.6,
+        "word": " in"
+      },
+      {
+        "start": 82.6,
+        "end": 83.06,
+        "word": " progress"
+      },
+      {
+        "start": 83.06,
+        "end": 83.62,
+        "word": " fails."
+      }
+    ]
+  },
+  {
+    "start": 84.58,
+    "end": 85.82,
+    "text": " Deemed gate blocked the transition.",
+    "words": [
+      {
+        "start": 84.58,
+        "end": 84.72,
+        "word": " Deemed"
+      },
+      {
+        "start": 84.72,
+        "end": 84.92,
+        "word": " gate"
+      },
+      {
+        "start": 84.92,
+        "end": 85.22,
+        "word": " blocked"
+      },
+      {
+        "start": 85.22,
+        "end": 85.52,
+        "word": " the"
+      },
+      {
+        "start": 85.52,
+        "end": 85.82,
+        "word": " transition."
+      }
+    ]
+  },
+  {
+    "start": 86.62,
+    "end": 90.94,
+    "text": " Max Civil Penalty, $1,271,078.",
+    "words": [
+      {
+        "start": 86.46,
+        "end": 86.8,
+        "word": " Max"
+      },
+      {
+        "start": 86.8,
+        "end": 87.12,
+        "word": " Civil"
+      },
+      {
+        "start": 87.12,
+        "end": 87.52,
+        "word": " Penalty,"
+      },
+      {
+        "start": 87.92,
+        "end": 88.24,
+        "word": " $1"
+      },
+      {
+        "start": 88.24,
+        "end": 89.32,
+        "word": ",271"
+      },
+      {
+        "start": 89.32,
+        "end": 90.94,
+        "word": ",078."
+      }
+    ]
+  },
+  {
+    "start": 91.62,
+    "end": 93.86,
+    "text": " One click reassignment to Marcus Vance,",
+    "words": [
+      {
+        "start": 91.62,
+        "end": 92.08,
+        "word": " One"
+      },
+      {
+        "start": 92.08,
+        "end": 92.36,
+        "word": " click"
+      },
+      {
+        "start": 92.36,
+        "end": 92.96,
+        "word": " reassignment"
+      },
+      {
+        "start": 92.96,
+        "end": 93.3,
+        "word": " to"
+      },
+      {
+        "start": 93.3,
+        "end": 93.52,
+        "word": " Marcus"
+      },
+      {
+        "start": 93.52,
+        "end": 93.86,
+        "word": " Vance,"
+      }
+    ]
+  },
+  {
+    "start": 94.42,
+    "end": 96.22,
+    "text": " a US person, clears the ticket.",
+    "words": [
+      {
+        "start": 94.42,
+        "end": 94.48,
+        "word": " a"
+      },
+      {
+        "start": 94.48,
+        "end": 94.7,
+        "word": " US"
+      },
+      {
+        "start": 94.7,
+        "end": 95.26,
+        "word": " person,"
+      },
+      {
+        "start": 95.56,
+        "end": 95.74,
+        "word": " clears"
+      },
+      {
+        "start": 95.74,
+        "end": 96.0,
+        "word": " the"
+      },
+      {
+        "start": 96.0,
+        "end": 96.22,
+        "word": " ticket."
+      }
+    ]
+  },
+  {
+    "start": 96.82,
+    "end": 97.82,
+    "text": " The hold label drops.",
+    "words": [
+      {
+        "start": 96.82,
+        "end": 96.84,
+        "word": " The"
+      },
+      {
+        "start": 96.84,
+        "end": 97.08,
+        "word": " hold"
+      },
+      {
+        "start": 97.08,
+        "end": 97.32,
+        "word": " label"
+      },
+      {
+        "start": 97.32,
+        "end": 97.82,
+        "word": " drops."
+      }
+    ]
+  },
+  {
+    "start": 98.42,
+    "end": 99.36,
+    "text": " The transition succeeds.",
+    "words": [
+      {
+        "start": 98.42,
+        "end": 98.42,
+        "word": " The"
+      },
+      {
+        "start": 98.42,
+        "end": 98.74,
+        "word": " transition"
+      },
+      {
+        "start": 98.74,
+        "end": 99.36,
+        "word": " succeeds."
+      }
+    ]
+  },
+  {
+    "start": 100.5,
+    "end": 103.04,
+    "text": " Judge-9 looks like a routine firmware bug.",
+    "words": [
+      {
+        "start": 100.5,
+        "end": 100.5,
+        "word": " Judge"
+      },
+      {
+        "start": 100.5,
+        "end": 101.2,
+        "word": "-9"
+      },
+      {
+        "start": 101.2,
+        "end": 101.48,
+        "word": " looks"
+      },
+      {
+        "start": 101.48,
+        "end": 101.74,
+        "word": " like"
+      },
+      {
+        "start": 101.74,
+        "end": 101.84,
+        "word": " a"
+      },
+      {
+        "start": 101.84,
+        "end": 102.08,
+        "word": " routine"
+      },
+      {
+        "start": 102.08,
+        "end": 102.58,
+        "word": " firmware"
+      },
+      {
+        "start": 102.58,
+        "end": 103.04,
+        "word": " bug."
+      }
+    ]
+  },
+  {
+    "start": 103.6,
+    "end": 104.1,
+    "text": " It is unmarked.",
+    "words": [
+      {
+        "start": 103.6,
+        "end": 103.64,
+        "word": " It"
+      },
+      {
+        "start": 103.64,
+        "end": 103.76,
+        "word": " is"
+      },
+      {
+        "start": 103.76,
+        "end": 104.1,
+        "word": " unmarked."
+      }
+    ]
+  },
+  {
+    "start": 104.96,
+    "end": 106.6,
+    "text": " Deemed gate traces the parent epic",
+    "words": [
+      {
+        "start": 104.96,
+        "end": 105.1,
+        "word": " Deemed"
+      },
+      {
+        "start": 105.1,
+        "end": 105.3,
+        "word": " gate"
+      },
+      {
+        "start": 105.3,
+        "end": 105.62,
+        "word": " traces"
+      },
+      {
+        "start": 105.62,
+        "end": 105.98,
+        "word": " the"
+      },
+      {
+        "start": 105.98,
+        "end": 106.3,
+        "word": " parent"
+      },
+      {
+        "start": 106.3,
+        "end": 106.6,
+        "word": " epic"
+      }
+    ]
+  },
+  {
+    "start": 106.6,
+    "end": 108.82,
+    "text": " through teamwork graph and JIRA hierarchy,",
+    "words": [
+      {
+        "start": 106.6,
+        "end": 106.96,
+        "word": " through"
+      },
+      {
+        "start": 106.96,
+        "end": 107.26,
+        "word": " teamwork"
+      },
+      {
+        "start": 107.26,
+        "end": 107.74,
+        "word": " graph"
+      },
+      {
+        "start": 107.74,
+        "end": 108.0,
+        "word": " and"
+      },
+      {
+        "start": 108.0,
+        "end": 108.32,
+        "word": " JIRA"
+      },
+      {
+        "start": 108.32,
+        "end": 108.82,
+        "word": " hierarchy,"
+      }
+    ]
+  },
+  {
+    "start": 109.38,
+    "end": 112.9,
+    "text": " inherits ECCN 3001 and fail closes",
+    "words": [
+      {
+        "start": 109.38,
+        "end": 109.84,
+        "word": " inherits"
+      },
+      {
+        "start": 109.84,
+        "end": 110.62,
+        "word": " ECCN"
+      },
+      {
+        "start": 110.62,
+        "end": 111.84,
+        "word": " 3001"
+      },
+      {
+        "start": 111.84,
+        "end": 112.32,
+        "word": " and"
+      },
+      {
+        "start": 112.32,
+        "end": 112.58,
+        "word": " fail"
+      },
+      {
+        "start": 112.58,
+        "end": 112.9,
+        "word": " closes"
+      }
+    ]
+  },
+  {
+    "start": 112.9,
+    "end": 115.18,
+    "text": " because Alex Mercer is unverified.",
+    "words": [
+      {
+        "start": 112.9,
+        "end": 113.48,
+        "word": " because"
+      },
+      {
+        "start": 113.48,
+        "end": 113.82,
+        "word": " Alex"
+      },
+      {
+        "start": 113.82,
+        "end": 114.18,
+        "word": " Mercer"
+      },
+      {
+        "start": 114.18,
+        "end": 114.6,
+        "word": " is"
+      },
+      {
+        "start": 114.6,
+        "end": 115.18,
+        "word": " unverified."
+      }
+    ]
+  },
+  {
+    "start": 115.9,
+    "end": 116.96,
+    "text": " Privacy is statutory.",
+    "words": [
+      {
+        "start": 115.9,
+        "end": 116.22,
+        "word": " Privacy"
+      },
+      {
+        "start": 116.22,
+        "end": 116.64,
+        "word": " is"
+      },
+      {
+        "start": 116.64,
+        "end": 116.96,
+        "word": " statutory."
+      }
+    ]
+  },
+  {
+    "start": 117.9,
+    "end": 120.38,
+    "text": " ECO Admin view shows the country analysis.",
+    "words": [
+      {
+        "start": 117.9,
+        "end": 118.26,
+        "word": " ECO"
+      },
+      {
+        "start": 118.26,
+        "end": 118.7,
+        "word": " Admin"
+      },
+      {
+        "start": 118.7,
+        "end": 119.04,
+        "word": " view"
+      },
+      {
+        "start": 119.04,
+        "end": 119.32,
+        "word": " shows"
+      },
+      {
+        "start": 119.32,
+        "end": 119.6,
+        "word": " the"
+      },
+      {
+        "start": 119.6,
+        "end": 119.78,
+        "word": " country"
+      },
+      {
+        "start": 119.78,
+        "end": 120.38,
+        "word": " analysis."
+      }
+    ]
+  },
+  {
+    "start": 121.14,
+    "end": 125.54,
+    "text": " Engineer view strips citizenship under 8 USC 1324B",
+    "words": [
+      {
+        "start": 121.14,
+        "end": 121.36,
+        "word": " Engineer"
+      },
+      {
+        "start": 121.36,
+        "end": 121.82,
+        "word": " view"
+      },
+      {
+        "start": 121.82,
+        "end": 122.1,
+        "word": " strips"
+      },
+      {
+        "start": 122.1,
+        "end": 122.82,
+        "word": " citizenship"
+      },
+      {
+        "start": 122.82,
+        "end": 123.2,
+        "word": " under"
+      },
+      {
+        "start": 123.2,
+        "end": 123.54,
+        "word": " 8"
+      },
+      {
+        "start": 123.54,
+        "end": 124.18,
+        "word": " USC"
+      },
+      {
+        "start": 124.18,
+        "end": 125.54,
+        "word": " 1324B"
+      }
+    ]
+  },
+  {
+    "start": 125.54,
+    "end": 128.18,
+    "text": " and keeps only the verdict and cleared teammates.",
+    "words": [
+      {
+        "start": 125.54,
+        "end": 125.98,
+        "word": " and"
+      },
+      {
+        "start": 125.98,
+        "end": 126.16,
+        "word": " keeps"
+      },
+      {
+        "start": 126.16,
+        "end": 126.62,
+        "word": " only"
+      },
+      {
+        "start": 126.62,
+        "end": 126.82,
+        "word": " the"
+      },
+      {
+        "start": 126.82,
+        "end": 127.12,
+        "word": " verdict"
+      },
+      {
+        "start": 127.12,
+        "end": 127.48,
+        "word": " and"
+      },
+      {
+        "start": 127.48,
+        "end": 127.8,
+        "word": " cleared"
+      },
+      {
+        "start": 127.8,
+        "end": 128.18,
+        "word": " teammates."
+      }
+    ]
+  },
+  {
+    "start": 129.0,
+    "end": 130.98,
+    "text": " Rovo, cursor and clawed agents",
+    "words": [
+      {
+        "start": 129.0,
+        "end": 129.28,
+        "word": " Rovo,"
+      },
+      {
+        "start": 129.7,
+        "end": 129.78,
+        "word": " cursor"
+      },
+      {
+        "start": 129.78,
+        "end": 130.3,
+        "word": " and"
+      },
+      {
+        "start": 130.3,
+        "end": 130.72,
+        "word": " clawed"
+      },
+      {
+        "start": 130.72,
+        "end": 130.98,
+        "word": " agents"
+      }
+    ]
+  },
+  {
+    "start": 130.98,
+    "end": 133.54,
+    "text": " call the same deterministic MCP tools.",
+    "words": [
+      {
+        "start": 130.98,
+        "end": 131.3,
+        "word": " call"
+      },
+      {
+        "start": 131.3,
+        "end": 131.48,
+        "word": " the"
+      },
+      {
+        "start": 131.48,
+        "end": 131.76,
+        "word": " same"
+      },
+      {
+        "start": 131.76,
+        "end": 132.44,
+        "word": " deterministic"
+      },
+      {
+        "start": 132.44,
+        "end": 133.06,
+        "word": " MCP"
+      },
+      {
+        "start": 133.06,
+        "end": 133.54,
+        "word": " tools."
+      }
+    ]
+  },
+  {
+    "start": 134.06,
+    "end": 136.84,
+    "text": " Skill.md requires check deemed export",
+    "words": [
+      {
+        "start": 134.06,
+        "end": 134.36,
+        "word": " Skill"
+      },
+      {
+        "start": 134.36,
+        "end": 134.84,
+        "word": ".md"
+      },
+      {
+        "start": 134.84,
+        "end": 135.58,
+        "word": " requires"
+      },
+      {
+        "start": 135.58,
+        "end": 136.0,
+        "word": " check"
+      },
+      {
+        "start": 136.0,
+        "end": 136.36,
+        "word": " deemed"
+      },
+      {
+        "start": 136.36,
+        "end": 136.84,
+        "word": " export"
+      }
+    ]
+  },
+  {
+    "start": 136.84,
+    "end": 138.82,
+    "text": " before any controlled spec pull.",
+    "words": [
+      {
+        "start": 136.84,
+        "end": 137.34,
+        "word": " before"
+      },
+      {
+        "start": 137.34,
+        "end": 137.74,
+        "word": " any"
+      },
+      {
+        "start": 137.74,
+        "end": 138.18,
+        "word": " controlled"
+      },
+      {
+        "start": 138.18,
+        "end": 138.54,
+        "word": " spec"
+      },
+      {
+        "start": 138.54,
+        "end": 138.82,
+        "word": " pull."
+      }
+    ]
+  },
+  {
+    "start": 139.38,
+    "end": 140.92,
+    "text": " The payload is privacy redacted.",
+    "words": [
+      {
+        "start": 139.38,
+        "end": 139.46,
+        "word": " The"
+      },
+      {
+        "start": 139.46,
+        "end": 139.74,
+        "word": " payload"
+      },
+      {
+        "start": 139.74,
+        "end": 140.14,
+        "word": " is"
+      },
+      {
+        "start": 140.14,
+        "end": 140.42,
+        "word": " privacy"
+      },
+      {
+        "start": 140.42,
+        "end": 140.92,
+        "word": " redacted."
+      }
+    ]
+  },
+  {
+    "start": 140.92,
+    "end": 145.14,
+    "text": " Every decision writes a SHA-256 audit receipt.",
+    "words": [
+      {
+        "start": 140.92,
+        "end": 141.62,
+        "word": " Every"
+      },
+      {
+        "start": 141.62,
+        "end": 142.36,
+        "word": " decision"
+      },
+      {
+        "start": 142.36,
+        "end": 142.7,
+        "word": " writes"
+      },
+      {
+        "start": 142.7,
+        "end": 142.9,
+        "word": " a"
+      },
+      {
+        "start": 142.9,
+        "end": 143.18,
+        "word": " SHA"
+      },
+      {
+        "start": 143.18,
+        "end": 144.08,
+        "word": "-256"
+      },
+      {
+        "start": 144.08,
+        "end": 144.76,
+        "word": " audit"
+      },
+      {
+        "start": 144.76,
+        "end": 145.14,
+        "word": " receipt."
+      }
+    ]
+  },
+  {
+    "start": 145.86,
+    "end": 147.68,
+    "text": " Deemed gate stops the illegal export",
+    "words": [
+      {
+        "start": 145.86,
+        "end": 146.0,
+        "word": " Deemed"
+      },
+      {
+        "start": 146.0,
+        "end": 146.18,
+        "word": " gate"
+      },
+      {
+        "start": 146.18,
+        "end": 146.6,
+        "word": " stops"
+      },
+      {
+        "start": 146.6,
+        "end": 146.92,
+        "word": " the"
+      },
+      {
+        "start": 146.92,
+        "end": 147.1,
+        "word": " illegal"
+      },
+      {
+        "start": 147.1,
+        "end": 147.68,
+        "word": " export"
+      }
+    ]
+  },
+  {
+    "start": 147.68,
+    "end": 149.1,
+    "text": " before the ticket moves.",
+    "words": [
+      {
+        "start": 147.68,
+        "end": 148.14,
+        "word": " before"
+      },
+      {
+        "start": 148.14,
+        "end": 148.5,
+        "word": " the"
+      },
+      {
+        "start": 148.5,
+        "end": 148.7,
+        "word": " ticket"
+      },
+      {
+        "start": 148.7,
+        "end": 149.1,
+        "word": " moves."
+      }
+    ]
+  }
+]

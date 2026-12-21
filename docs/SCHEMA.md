@@ -226,8 +226,14 @@ app:
     memoryMB: 256
     architecture: arm64
   rovo:
-    name: DeemedGate Export Control
-    description: Deterministic EAR (15 CFR 734.13) & ITAR (22 CFR 120.50) deemed export gate for Jira, Confluence, and AI agents.
+    tag: deemedgt
+    description: Deterministic EAR/ITAR deemed-export gate for Jira and AI agents
+    keywords:
+      - deemed-export
+      - ear
+      - itar
+      - jira
+      - mcp
 ```
 
 > **Note on `permissions.external`:** Intentionally **EMPTY**. Zero outbound fetch domains = qualifies for Atlassian's **Runs on Atlassian** trust signal AND satisfies ITAR/EAR zero-external-egress requirements.

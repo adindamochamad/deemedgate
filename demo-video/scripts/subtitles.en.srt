@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:03,080
+If you assign one Jira ticket inside your Texas office
+
+2
+00:00:03,080 --> 00:00:05,550
+to the wrong dual-national engineer,
+
+3
+00:00:05,820 --> 00:00:08,500
+U.S. law calls that an illegal export.
+
+4
+00:00:08,980 --> 00:00:13,620
+Civil penalties reach $1.27 million per ITAR violation.
+
+5
+00:00:14,220 --> 00:00:18,680
+DeemedGate is a deterministic EAR and ITAR deemed-export gate
+
+6
+00:00:18,680 --> 00:00:20,950
+that runs entirely on Atlassian.
+
+7
+00:00:21,420 --> 00:00:24,350
+No external APIs. No LLM math.
+
+8
+00:00:24,720 --> 00:00:28,270
+This is the Export Control Tower on a clean judge project.
+
+9
+00:00:28,720 --> 00:00:30,650
+One click loads the demo program.
+
+10
+00:00:31,000 --> 00:00:36,500
+Statutory exposure prevented: $1,645,552.
+
+11
+00:00:37,560 --> 00:00:42,600
+Ticket JUDGE-6 is EAR ECCN 3E001,
+
+12
+00:00:42,820 --> 00:00:47,180
+assigned to Dr. Wei Chen, born in China, now a Canadian citizen.
+
+13
+00:00:47,700 --> 00:00:52,300
+Under EAR 15 CFR 734.13(b),
+
+14
+00:00:52,500 --> 00:00:55,080
+only the most recent nationality counts.
+
+15
+00:00:55,760 --> 00:00:57,100
+Canada is NLR.
+
+16
+00:00:57,360 --> 00:00:58,800
+Verdict: CLEAR.
+
+17
+00:00:59,200 --> 00:01:01,100
+The same engineer on JUDGE-7,
+
+18
+00:01:01,320 --> 00:01:03,600
+ITAR USML Category IV.
+
+19
+00:01:03,940 --> 00:01:08,500
+ITAR 22 CFR 120.50(b) evaluates
+
+20
+00:01:08,880 --> 00:01:10,900
+every current and prior nationality.
+
+21
+00:01:11,460 --> 00:01:15,050
+China is a 126.1 proscribed country.
+
+22
+00:01:15,500 --> 00:01:18,500
+Verdict: PROHIBITED. Hard-block armed.
+
+23
+00:01:19,120 --> 00:01:20,100
+Watch the workflow.
+
+24
+00:01:20,520 --> 00:01:24,030
+Moving JUDGE-7 from Backlog to In Progress fails.
+
+25
+00:01:24,580 --> 00:01:26,100
+DeemedGate blocked the transition.
+
+26
+00:01:26,620 --> 00:01:31,250
+Max civil penalty: $1,271,078.
+
+27
+00:01:31,620 --> 00:01:34,200
+One-click reassignment to Marcus Vance,
+
+28
+00:01:34,420 --> 00:01:36,500
+a U.S. person, clears the ticket.
+
+29
+00:01:36,820 --> 00:01:38,150
+The hold label drops.
+
+30
+00:01:38,420 --> 00:01:39,900
+The transition succeeds.
+
+31
+00:01:40,500 --> 00:01:43,200
+JUDGE-9 looks like a routine firmware bug.
+
+32
+00:01:43,600 --> 00:01:44,500
+It is unmarked.
+
+33
+00:01:44,960 --> 00:01:48,950
+DeemedGate traces the parent epic through Teamwork Graph and Jira hierarchy,
+
+34
+00:01:49,380 --> 00:01:53,000
+inherits ECCN 3E001, and fail-closes
+
+35
+00:01:53,000 --> 00:01:55,550
+because Alex Mercer is unverified.
+
+36
+00:01:55,900 --> 00:01:57,400
+Privacy is statutory.
+
+37
+00:01:57,900 --> 00:02:00,700
+ECO Admin View shows the country analysis.
+
+38
+00:02:01,140 --> 00:02:05,540
+Engineer View strips citizenship under 8 U.S.C. 1324b
+
+39
+00:02:05,540 --> 00:02:08,650
+and keeps only the verdict and cleared teammates.
+
+40
+00:02:09,000 --> 00:02:13,800
+Rovo, Cursor, and Claude agents call the same deterministic MCP tools.
+
+41
+00:02:14,060 --> 00:02:16,840
+SKILL.md requires check-deemed-export
+
+42
+00:02:16,840 --> 00:02:19,000
+before any controlled spec pull.
+
+43
+00:02:19,380 --> 00:02:20,920
+The payload is privacy-redacted.
+
+44
+00:02:20,920 --> 00:02:25,400
+Every decision writes a SHA-256 audit receipt.
+
+45
+00:02:25,860 --> 00:02:29,400
+DeemedGate stops the illegal export before the ticket moves.

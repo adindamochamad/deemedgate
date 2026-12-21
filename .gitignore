@@ -1,0 +1,13 @@
+node_modules/
+static/deemedgate/node_modules/
+static/deemedgate/build/
+static/deemedgate/dist/
+.DS_Store
+*.log
+.env
+.env.*
+coverage/
+.forge/
+*.bak
+__pycache__/
+*.pyc

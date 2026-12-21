@@ -1,0 +1,107 @@
+[
+  [
+    0,
+    "hook",
+    "01 / THE RISK",
+    "One ticket. Two outcomes.",
+    "A deemed export can happen without crossing a border."
+  ],
+  [
+    8.8,
+    "penalty",
+    "01 / THE RISK",
+    "Small action. Serious exposure.",
+    "Illustrative maximum per violation shown in the demo dataset."
+  ],
+  [
+    14.2,
+    "platform",
+    "02 / THE PRODUCT",
+    "Meet DeemedGate.",
+    "A deterministic workflow gate, built on Atlassian Forge."
+  ],
+  [
+    24.7,
+    "tower",
+    "02 / THE PRODUCT",
+    "Your program. In one view.",
+    "Production capture \u2022 clean JUDGE project \u2022 synthetic demo roster"
+  ],
+  [
+    37.5,
+    "ear",
+    "03 / SAME ENGINEER",
+    "EAR: clear to proceed.",
+    "Dr. Wei Chen \u2022 ECCN 3E001 \u2022 demo policy result"
+  ],
+  [
+    58.8,
+    "block",
+    "04 / THE HARD BLOCK",
+    "Jira says no.",
+    "Preview of the actual production transition rejection \u2022 JUDGE-7"
+  ],
+  [
+    62.0,
+    "itar",
+    "04 / THE HARD BLOCK",
+    "Same person. Different regime.",
+    "ITAR USML-IV \u2022 PROHIBITED in this demo"
+  ],
+  [
+    79.1,
+    "block",
+    "04 / THE HARD BLOCK",
+    "Stop the transition.",
+    "Actual production transition rejection \u2022 JUDGE-7"
+  ],
+  [
+    91.6,
+    "clear",
+    "05 / THE RESOLUTION",
+    "Clear the person. Unblock the work.",
+    "Recorded reassignment result \u2022 Marcus Vance \u2022 U.S. person"
+  ],
+  [
+    98.4,
+    "allowed",
+    "05 / THE RESOLUTION",
+    "And work moves forward.",
+    "Actual Jira status after reassignment"
+  ],
+  [
+    100.5,
+    "inherit",
+    "06 / CONNECTED CONTEXT",
+    "Unmarked does not mean uncontrolled.",
+    "Inherited ECCN 3E001 \u2022 unverified contractor \u2022 blocked"
+  ],
+  [
+    115.9,
+    "privacy",
+    "07 / LEAST DISCLOSURE",
+    "One decision. Two views.",
+    "Country details stay in the ECO view; engineer payloads are redacted."
+  ],
+  [
+    129.0,
+    "mcp",
+    "08 / AGENT PRE-FLIGHT",
+    "Check before context.",
+    "Read-only MCP tools \u2022 the same deterministic backend"
+  ],
+  [
+    140.92,
+    "audit",
+    "09 / THE RECEIPT",
+    "Leave a verifiable record.",
+    "Canonical JSON + SHA-256 \u2022 recorded production audit trail"
+  ],
+  [
+    149.6,
+    "end",
+    "DEEMEDGATE",
+    "Before the ticket moves.",
+    "Deterministic decisions. Evidence you can inspect."
+  ]
+]

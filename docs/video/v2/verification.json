@@ -1,0 +1,17 @@
+{
+  "video": "docs/video/deemedgate-demo-v2.mp4",
+  "duration_seconds": 155.1,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "file_bytes": 23959957,
+  "decode_errors": 0,
+  "subtitle_count": 45,
+  "caption_timeline_valid": true,
+  "title_and_caption_fit": true,
+  "integrated_lufs": -16.38,
+  "true_peak_dbtp": -1.96,
+  "mid_scene_motion_mean_pixel_delta": 3.570878169449598,
+  "hard_block_preview_seconds": 58.8,
+  "source": "Recorded production screenshots; animated editorial walkthrough"
+}

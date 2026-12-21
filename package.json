@@ -1,0 +1,17 @@
+{
+  "name": "deemedgate",
+  "version": "1.0.0",
+  "description": "Deterministic EAR (15 CFR 734.13) & ITAR (22 CFR 120.50) Deemed Export Control Gate for Jira, Confluence, Teamwork Graph, and MCP Agents",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build:ui": "npm --prefix static/deemedgate run build",
+    "lint:forge": "forge lint"
+  },
+  "dependencies": {
+    "@forge/api": "^6.1.1",
+    "@forge/kvs": "^1.0.2",
+    "@forge/resolver": "^1.6.11"
+  }
+}

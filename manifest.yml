@@ -1,0 +1,166 @@
+modules:
+  jira:issuePanel:
+    - key: deemedgate-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      viewportSize: large
+      title: DeemedGate Export Control
+      icon: resource:main;deemedgate-icon.svg
+
+  jira:projectPage:
+    - key: deemedgate-control-tower
+      resource: main
+      resolver:
+        function: resolver
+      title: Export Control Tower
+      icon: resource:main;deemedgate-icon.svg
+
+  jira:workflowValidator:
+    - key: deemedgate-transition-validator
+      name: DeemedGate EAR/ITAR Clearance Validator
+      description: Blocks transitions on export-controlled work items when the
+        assignee lacks valid EAR/ITAR deemed export clearance.
+      function: workflow-validator-fn
+      projectTypes:
+        - company-managed
+        - team-managed
+
+  trigger:
+    - key: deemedgate-issue-updated
+      function: issue-updated-fn
+      events:
+        - avi:jira:updated:issue
+
+  rovo:mcp:
+    - key: deemedgate-mcp
+      name: DeemedGate Export Control
+      tools:
+        - check-deemed-export
+        - find-cleared-engineers
+        - audit-project-exposure
+        - explain-regime-rule
+
+  action:
+    - key: check-deemed-export
+      name: Check Deemed Export Clearance
+      function: mcp-check-issue-fn
+      actionVerb: GET
+      description: >-
+        Evaluates a Jira issue (with inherited Epic/link controls) under US EAR
+        (15 CFR 734.13) and ITAR (22 CFR 120.50). Returns verdict, CFR citations,
+        and statutory exposure without leaking citizenship PII.
+      inputs:
+        issueKey:
+          title: Issue Key
+          type: string
+          required: true
+          description: Jira issue key to evaluate (e.g., AERO-12)
+        candidateAccountId:
+          title: Candidate Assignee Account ID
+          type: string
+          required: false
+          description: Optional Atlassian accountId or roster memberId to simulate before
+            assigning
+
+    - key: find-cleared-engineers
+      name: Find Cleared Engineers
+      function: mcp-find-cleared-fn
+      actionVerb: GET
+      description: >
+        Lists engineers from the Export Control Officer roster who are legally
+        cleared (US Person, NLR, or active BIS/DDTC license) to work on the
+        specified Jira issue.
+      inputs:
+        issueKey:
+          title: Issue Key
+          type: string
+          required: true
+          description: Jira issue key requiring a cleared assignee or reviewer
+
+    - key: audit-project-exposure
+      name: Audit Project Deemed Export Exposure
+      function: mcp-audit-project-fn
+      actionVerb: GET
+      description: >
+        Audits all classified work items in a Jira project for unauthorized
+        deemed export assignments, inherited control contamination, and expiring
+        BIS/DDTC licenses.
+      inputs:
+        projectKey:
+          title: Project Key
+          type: string
+          required: true
+          description: Jira project key to audit (e.g., AERO)
+
+    - key: explain-regime-rule
+      name: Explain EAR vs ITAR Dual-National Rule
+      function: mcp-explain-rule-fn
+      actionVerb: GET
+      description: >
+        Deterministically evaluates how EAR (15 CFR 734.13 most-recent
+        nationality) and ITAR (22 CFR 120.50 all current and prior
+        nationalities) apply to a given control code (ECCN or USML category) and
+        nationality profile.
+      inputs:
+        controlCode:
+          title: Control Code
+          type: string
+          required: true
+          description: ECCN (e.g., 3E001, 5E002) or USML category (e.g., USML-IV,
+            USML-VIII, USML-XV)
+        mostRecentCountry:
+          title: Most Recent Citizenship/PR ISO-2 Code
+          type: string
+          required: true
+          description: ISO-3166-1 alpha-2 country code (e.g., CA, IN, CN, DE)
+        priorCountriesCsv:
+          title: Prior Citizenships CSV
+          type: string
+          required: false
+          description: Optional comma-separated prior citizenship ISO-2 codes (e.g., CN,RU)
+
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: workflow-validator-fn
+      handler: index.validateTransition
+    - key: issue-updated-fn
+      handler: index.onIssueUpdated
+    - key: mcp-check-issue-fn
+      handler: index.mcpCheckDeemedExport
+    - key: mcp-find-cleared-fn
+      handler: index.mcpFindClearedEngineers
+    - key: mcp-audit-project-fn
+      handler: index.mcpAuditProjectExposure
+    - key: mcp-explain-rule-fn
+      handler: index.mcpExplainRegimeRule
+
+resources:
+  - key: main
+    path: static/deemedgate/build
+
+permissions:
+  scopes:
+    - storage:app
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - read:chat:rovo
+    - read:graph:issue:jira
+    - read:graph:issue-remote-link:jira
+    - read:graph:project:jira
+    - read:graph:user:atlassian
+    - read:graph:page:confluence
+  content:
+    styles:
+      - unsafe-inline
+
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  description: Deterministic EAR (15 CFR 734.13) & ITAR (22 CFR 120.50) deemed
+    export gate for Jira, Confluence, and AI agents.
+  id: ari:cloud:ecosystem::app/ff7d21c6-0011-4848-b563-73412ae4abe3
