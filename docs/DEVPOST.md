@@ -42,7 +42,7 @@ YouTube URL: pending. Codegeist 2026 requires a **public** YouTube upload.
 
 `SKILL.md` is in the repository root. Agents must call `check-deemed-export` and `find-cleared-engineers` before pulling a controlled spec or proposing an assignee.
 
-Public repository URL: pending. The local tree has no git remote yet.
+Public repository URL: https://github.com/adindamochamad/deemedgate
 
 Privacy and terms: https://gist.github.com/adindamochamad/e48c52869bbeacc9e22f5609fc3ca1a1
 
