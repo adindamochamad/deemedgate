@@ -26,15 +26,19 @@ Unlicensed. Sharing with anyone. Production. Jira.
 
 ## Demo video
 
-Local file: `demo-video/final/hackathon-demo.mp4`
+Local file: `demo-video/final/deemedgate-demo-real.mp4`
 
-- Duration: 2:31 (151.0s)
-- Resolution: 1920×1080, 30 fps
-- Format: cinematic hook/problem/closing clips + animated walkthrough of recorded production UI, not a continuous screen recording
-- Audio: English narration with original synthesized background music
-- Captions: burned-in English plus `demo-video/scripts/subtitles.srt`
-- Hard-block preview appears at ~0:59; narrated workflow sequence begins at ~1:19
-- Editable fallback: `docs/video/deemedgate-demo-v2.mp4`
+- Duration: 2:48 (168.5s)
+- Resolution: 1920×1080, 30 fps, H.264 + AAC
+- Format: **live screen recording** of the production app on a real Jira Cloud site
+  (`one-atlas-cfas.atlassian.net`) — visible cursor, real clicks, real state changes.
+  No slideshow, no mockups, no AI-generated footage.
+- Audio: English narration
+- Captions: burned-in English plus `demo-video/final/deemedgate-demo-real.srt`
+- Recorded beats, in order: Export Control Tower KPIs → Blocked/Expiring filters →
+  **workflow hard block on AERO-27** (Jira `Transition failed` with the DeemedGate
+  statutory message, zoomed) at ~1:02 → encrypted ECO roster → §1324b Engineer View
+  redaction → Rovo MCP `check-deemed-export` live JSON → SHA-256 audit receipts
 
 YouTube URL: pending. Codegeist 2026 requires a **public** YouTube upload.
 
