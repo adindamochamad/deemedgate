@@ -11,3 +11,4 @@ coverage/
 *.bak
 __pycache__/
 *.pyc
+demo-video/assets/seg*.mp4
