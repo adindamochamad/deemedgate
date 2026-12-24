@@ -1,6 +1,6 @@
 # DeemedGate — Devpost submission package
 
-Status: ready for review. Do not submit until the public YouTube URL is attached and the entrant confirms.
+Status: ready to submit — public YouTube URL attached. Entrant submits on Devpost manually.
 
 ## Project name
 
@@ -40,7 +40,7 @@ Local file: `demo-video/final/deemedgate-demo-real.mp4`
   statutory message, zoomed) at ~1:02 → encrypted ECO roster → §1324b Engineer View
   redaction → Rovo MCP `check-deemed-export` live JSON → SHA-256 audit receipts
 
-YouTube URL: pending. Codegeist 2026 requires a **public** YouTube upload.
+YouTube URL: https://youtu.be/dr3ZQwQT0Pg (public, verified 2026-12-22 — oEmbed 200, `isUnlisted`: false, ~2:41 on YouTube).
 
 ## Code / SKILL.md
 
